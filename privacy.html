@@ -12,7 +12,7 @@
 </head>
 <body>
 <h1>List Sender privacy policy</h1>
-<p class="updated">Last updated: December 11, 2026</p>
+<p class="updated">Last updated: December 14, 2026</p>
 
 <p>List Sender is a program that runs on your own Windows computer. This policy explains what it does with your information, including information it receives from Google.</p>
 
@@ -26,21 +26,27 @@
   <li><strong>View and manage basic Gmail settings</strong> (<code>gmail.settings.basic</code>): Google's permission covers viewing and changing settings. List Sender only uses it to read the signature you set in Gmail for your address so it can be added to the draft.</li>
 </ul>
 <p>List Sender does not read, search, download or delete your email. It also reads your Google account's email address, only to confirm that you signed in as the account you chose.</p>
+<p>If you load your mailing list from Google Sheets, List Sender asks, in a separate sign-in, for these permissions only:</p>
+<ul>
+  <li><strong>See all your Google Sheets spreadsheets</strong> (<code>spreadsheets.readonly</code>): read-only. List Sender only reads the title and tab names of the sheet whose link you paste, and the rows of the one tab you choose, to build the recipient list. It never changes, creates or deletes a sheet.</li>
+  <li><strong>Your email address</strong> (<code>openid</code>, <code>email</code>): only to show which Google account is signed in.</li>
+</ul>
 
 <h2>How Google data is used, stored and shared</h2>
 <ul>
   <li>Your Gmail signature is fetched each time you save a draft, placed in that draft, and not kept afterward.</li>
-  <li>The sign-in (a refresh token that lets the program save drafts without asking you each time) is stored encrypted with Windows data protection on your computer, tied to your Windows login. You can remove it at any time with <strong>Sign out</strong> in the Accounts window, or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>The rows of the sheet tab you choose are read each time you load or reload the list and are kept only in the program's memory while it runs. Only the sheet's link and the tab you chose are saved in the settings on your computer.</li>
+  <li>The sign-in (a refresh token that lets the program save drafts without asking you each time) is stored encrypted with Windows data protection on your computer, tied to your Windows login. You can remove it at any time with <strong>Sign out</strong> in the Accounts window (or, for Google Sheets, in the From Google Sheets window), or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
   <li>Google user data is not transferred to the author or to any third party, is not used for advertising, and is not used to train any AI or machine learning model. No person reads it.</li>
 </ul>
 
 <p>List Sender's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h2>Other services</h2>
-<p>The only network connections List Sender makes are to Google (to sign in and to save drafts and read your signature) and, only if you use the location search in the calendar event section, to OpenStreetMap's public Nominatim service, which receives just the address text you typed. Outlook routes open the draft in the Outlook program on your computer.</p>
+<p>The only network connections List Sender makes are to Google (to sign in, to save drafts and read your signature, and to read the Google Sheet you choose) and, only if you use the location search in the calendar event section, to OpenStreetMap's public Nominatim service, which receives just the address text you typed. Outlook routes open the draft in the Outlook program on your computer.</p>
 
 <h2>Deleting your data</h2>
-<p>Choose <strong>Sign out</strong> in the Accounts window, remove List Sender at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and delete the folder <code>%AppData%\List Sender</code>. That removes everything the program stored.</p>
+<p>Choose <strong>Sign out</strong> in the Accounts window and in the From Google Sheets window, remove List Sender at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and delete the folder <code>%AppData%\List Sender</code>. That removes everything the program stored.</p>
 
 <h2>Changes and contact</h2>
 <p>If this policy changes, the date above changes. Questions: <a href="mailto:DiazoDigital@gmail.com">DiazoDigital@gmail.com</a>.</p>
