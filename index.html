@@ -21,14 +21,16 @@
 
 <h2>What it does</h2>
 <ul>
-  <li>Reads a spreadsheet or list of names and email addresses and lets you pick who receives the message.</li>
+  <li>Reads an Excel, CSV or text file — or a tab of a Google Sheet — of names and email addresses and lets you pick who receives the message.</li>
   <li>Creates the draft in new Outlook or classic Outlook, or saves it as a draft in your Gmail account.</li>
   <li>Keeps your formatting, pictures, attachments and calendar invitations, and adds your Gmail signature on the Gmail route.</li>
   <li>Never sends anything. You review the draft and press Send yourself.</li>
 </ul>
 
 <h2>Google sign-in</h2>
-<p>If you choose the Gmail route, List Sender asks you to sign in with Google. It asks only for two permissions: Google's <strong>compose</strong> permission, which covers drafts and sending, and permission to <strong>view and manage basic Gmail settings</strong>. List Sender only uses them to save drafts and to read your signature. It never sends mail and it cannot read your mail. The sign-in is kept encrypted on your own computer. See the <a href="privacy.html">privacy policy</a> for details.</p>
+<p>If you choose the Gmail route, List Sender asks you to sign in with Google. It asks only for two permissions: Google's <strong>compose</strong> permission (<code>gmail.compose</code>), which covers drafts and sending, and permission to <strong>view and manage basic Gmail settings</strong> (<code>gmail.settings.basic</code>). List Sender only uses them to save drafts and to read your signature. It never sends mail and it cannot read your mail.</p>
+<p>If you load your recipient list from Google Sheets, List Sender asks, in a separate sign-in, only for read-only permission to <strong>see all your Google Sheets spreadsheets</strong> (<code>spreadsheets.readonly</code>) and <strong>your email address</strong> (<code>openid</code>, <code>email</code>) to show which Google account is signed in. It only reads the title, tab names and the one tab you choose, and never changes, creates or deletes a sheet.</p>
+<p>Sign-ins are kept encrypted on your own computer. See the <a href="privacy.html">privacy policy</a> for details.</p>
 
 <h2>Requirements</h2>
 <p>Windows 10 or 11. Outlook (new or classic) or a Gmail account.</p>
